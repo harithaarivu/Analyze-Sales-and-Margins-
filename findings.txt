@@ -1,0 +1,19 @@
+SALES ANALYSIS REPORT
+=====================
+
+Original rows: 541909
+Cleaned rows: 536641
+Valid sales rows: 524878
+Net sales: 10642110.80
+
+KEY FINDINGS
+------------
+1. Highest sales country: United Kingdom
+2. Highest sales product: DOTCOM POSTAGE
+3. Highest sales month: 2011-11
+
+LIMITATIONS
+-----------
+UnitCost is not available. Gross Profit and Gross Margin cannot be calculated.
+Category is not available. Category-wise analysis cannot be calculated.
+Returned flag is not available. The assignment return-rate definition cannot be calculated.
